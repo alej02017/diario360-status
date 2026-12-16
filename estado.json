@@ -1,0 +1,15 @@
+{
+  "schema": "diario360-memory-estado/1",
+  "estado": "prueba_conectividad",
+  "generado": "2026-12-16",
+  "memory": "0.13",
+  "editor": {
+    "version": "0.24",
+    "revision": "0f4e4389167244e8b6953bf726c76f89e6636a1a751657c85bb8b924f443c237"
+  },
+  "senior": {
+    "version": "0.06",
+    "revision": "ef9754b8d789fecde1552167b25230134895a9673907d38532dc49d34d54116d"
+  },
+  "verificacion": "Datos históricos; vigencia no verificada en Editorial Memory."
+}
